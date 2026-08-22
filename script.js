@@ -47,7 +47,9 @@ async function loadUploadedImages() {
 
             if (result.error) {
                 console.error(
-                    "Could not load " + category.folder,
+                    "Could not load " +
+                    category.folder +
+                    ":",
                     result.error
                 );
                 continue;
@@ -96,15 +98,13 @@ async function loadUploadedImages() {
 
             console.error(
                 "Could not load " +
-                category.folder,
+                category.folder +
+                ":",
                 error
             );
         }
     }
 
-    /*
-     * Refresh currently open gallery
-     */
     if (currentService) {
         currentImageIndex = 0;
         updatePopupImage();
