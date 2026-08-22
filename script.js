@@ -1685,20 +1685,17 @@ async function loadUploadedImages() {
                         }
                     );
 
+if (result.error) {
 
-            if (result.error) {
+    console.error(
+        "Could not load " +
+        category.folder +
+        ":",
+        result.error
+    );
 
-                console.log(
-                    "Could not load " +
-                    category.folder +
-                    ":",
-                    result.error.message
-                );
-
-                continue;
-
-            }
-
+    continue;
+}
 
             const files =
                 result.data || [];
