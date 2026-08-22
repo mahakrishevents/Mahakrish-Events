@@ -29,9 +29,6 @@ let supabaseClient = null;
                 SUPABASE_URL,
                 SUPABASE_KEY
             );
-
-        loadUploadedImages();
-
         return;
 
     }
