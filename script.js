@@ -103,9 +103,6 @@ const serviceData = {
 
         images: [
 
-            "images/thoranam/1.jpeg",
-            "images/thoranam/2.jpeg",
-            "images/thoranam/3.jpeg"
 
         ]
 
@@ -121,10 +118,6 @@ const serviceData = {
 
         images: [
 
-            "images/sandadi/1.jpeg",
-            "images/sandadi/2.jpeg",
-            "images/sandadi/3.jpeg"
-
         ]
 
     },
@@ -139,10 +132,7 @@ const serviceData = {
 
         images: [
 
-            "images/sambaram/1.jpeg",
-            "images/sambaram/2.jpeg",
-            "images/sambaram/3.jpeg"
-
+           
         ]
 
     },
@@ -157,10 +147,7 @@ const serviceData = {
 
         images: [
 
-            "images/sannaayi/1.jpeg",
-            "images/sannaayi/2.jpeg",
-            "images/sannaayi/3.jpeg"
-
+           
         ]
 
     }
