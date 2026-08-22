@@ -136,7 +136,7 @@ header {
     padding: 120px 10% 80px;
 
     background-image:
-        url("images/top.jpeg");
+        url("top.jpeg");
 
     background-size: cover;
 
@@ -352,7 +352,7 @@ header {
             rgba(45, 35, 24, 0.35)
         ),
 
-        url("images/background.jpeg");
+        url("background.jpeg");
 
     background-size: cover;
 
@@ -478,7 +478,7 @@ header {
     color: white;
 
     background-image:
-        url("images/thoranam.jpeg");
+        url("thoranam.jpeg");
 
     background-size: cover;
 
